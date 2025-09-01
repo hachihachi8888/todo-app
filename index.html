@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans&display=swap" rel="stylesheet">
+</head>
+
+<body class>
+  <div class="background"></div>
+
+  <header class="header">
+    <h1 class="logo">TODO</h1>
+    <img src="images/icon-sun.svg" alt="Dark Mode Icon" class="theme-toggle" />
+  </header>
+
+  <main class="todo-app">
+    <div class="container">
+      <section class="input-section">
+        <input type="text" id="todo-input" placeholder="Create a new todo..." />
+      </section>
+
+      <ul id="todo-list" class="todo-list">
+        <!---- JSでリストを追加していく --->
+      </ul>
+
+      <footer class="todo-footer">
+        <span id="items-left">0 items left</span>
+
+        <div class="filters-desktop">
+          <button class="filter-btn active">ALL</button>
+          <button class="filter-btn">Active</button>
+          <button class="filter-btn">Completed</button>
+        </div>
+
+        <button id="clear-completed">Clear Completed</button>
+      </footer>
+
+      <div class="filters filters-mobile">
+        <button class="filter-btn active">ALL</button>
+        <button class="filter-btn">Active</button>
+        <button class="filter-btn">Completed</button>
+      </div>
+      <p class="footer-note">Drag and drop to reorder list</p>
+    </div>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
